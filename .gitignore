@@ -1,0 +1,7 @@
+venv/
+data/
+*.csv
+__pycache__/
+confusions/
+confusions_multiclass/
+visualizations/
